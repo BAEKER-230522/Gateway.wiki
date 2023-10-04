@@ -79,18 +79,11 @@ docker:
 
 ### 01 Controller 계층의 역할과 책임
 
-1. HTTP 요청을 java 객체로 매핑
-2. 입력 유효성 검증
-    - Controller 에서 제시한 요청 조건을 만족하는지 검증한다.
-    
-    ```yaml
-    # Ex)
-    - 제시하는 Type 에 맞는 data 를 입력했는지
-    - 필수적으로 필요한 data 를 누락하지 않았는지
-    ```
-    
-3. UseCase 호출
-4. UseCase 응답을 HTTP 로 매핑 후 반환
+1. HTTP 요청을 java 객체로 매핑 
+2. UseCase 호출
+3. UseCase 응답을 HTTP 로 매핑 후 반환
+<br>
+⚠️ 입력 유효성 검증은 프론트 단에서 하기로 했음
 
 <br>
 
