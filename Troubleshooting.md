@@ -36,6 +36,8 @@ AWS 의 EC2 를 사용해 배포한 서비스였습니다.
 
 <br>
 
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
 ## 2️⃣ 민감정보 관리와 CI/CD
 
 가장 처음으로 맞닥뜨린 문제는 민감정보 암호화와 CI/CD 문제였습니다.
@@ -126,6 +128,8 @@ docker 와 관련된 환경변수들을 추가해
 
 <br>
 
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
 ## 3️⃣ Solved 서버의 분리
 
 다음으로 발생했던 문제는 크롤링 서비스로 인한 서버의 한계입니다.
@@ -166,6 +170,8 @@ BAEKER 를 개발한 저와 우영님은 둘 다 취업 준비생으로 소득�
 docker 를 사용한 모노레포 아키텍처에 도전하게 되었습니다.
 
 <br>
+
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
 
 ## 4️⃣ SSR 방식의 모노레포
 
@@ -259,6 +265,8 @@ redis 를 도입해 refesh token 을 생성하는 방식으로 문제를 해결�
 
 <br>
 
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
 ## 5️⃣ 본격적인 MSA 시작
 
 ![18](https://github.com/BAEKER-230522/Gateway/assets/115536240/e94f87d6-1144-411e-bcd5-662e0d34db8a)
@@ -350,6 +358,8 @@ NCP 에서 node 서버로 사용할 인스턴스 4대를 대여해 클러스터�
 
 <br>
 
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
 ## 6️⃣ GCP 의 GKE 로 정착 그리고 Solved 서버의 분리
 
 잘 사용 중이던 NCP 에서 왜 GCP 로 이동했었는지,
@@ -421,6 +431,8 @@ AWS 에서는 잘 작동되었지만 GCP 에서는 실패한다는 것을 확인
 NCP 에서 kubernetes 를 사용했던 경험으로 어렵지 않게 GKE 로 이전하게 되었습니다.
 
 <br>
+
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
 
 ## 7️⃣ GKE 계정 이동시 세팅의 간소화
 
@@ -510,7 +522,9 @@ runner group 으로 묶어서 하나의 runner 만 GCE 에 설치하면
 
 <br>
 
-## 8️⃣ 핵사고날 아키택처로 리팩토링 시작
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
+## 8️⃣ 핵사고날 아키텍처로 리팩토링 시작
 
 많은 우여곡절 끝에 서비스 배포에 성공하게 되었고 
 
@@ -680,6 +694,8 @@ SpringBootTest 어노테이션을 사용한 통합 환경 테스트로 변경했
 
 <br>
 
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
 ## 9️⃣ GCP 할당량 초과 문제
 
 마지막으로 GCP 의 할당량이 초과되어
@@ -813,6 +829,8 @@ NCP 크래딧이 조금 남아있어서 크래딧을 전부 소진시키기 위�
 
 <br>
 
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
 ## 🔟 마치며
 
 BAEKER 프로젝트를 진행하면서 많은 문제를 마주하고 절망하며 
@@ -847,3 +865,8 @@ BAEKER 프로젝트를 진행하면서 많은 문제를 마주하고 절망하�
 
 <br>
 
+끝까지 읽어주셔서 감사합니다.
+
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+
+<br>
