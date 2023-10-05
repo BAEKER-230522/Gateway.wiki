@@ -1,5 +1,7 @@
 ## 1️⃣ 서론
 
+![1](https://github.com/BAEKER-230522/Gateway/assets/115536240/9bb72acf-73c5-4d26-98f8-99f21391dcd1)
+
 안녕하세요 
 
 지금부터 Baeker 를 서비스하면서 겪었던 어려움과 
@@ -41,7 +43,7 @@ AWS 의 EC2 를 사용해 배포한 서비스였습니다.
 
 <br>
 
-v
+![3](https://github.com/BAEKER-230522/Gateway/assets/115536240/a4f59cdc-dbf1-4c6c-a094-67169eba353b)
 
 먼저 repository 로 소스 코드를 push 할 때 
 
@@ -53,7 +55,8 @@ v
 
 <br>
 
-v
+![4](https://github.com/BAEKER-230522/Gateway/assets/115536240/602a5213-c81f-4953-85d0-42d9f36e5fb1)
+
 
 우리가 원했던 요구사항은 
 
@@ -65,7 +68,7 @@ v
 
 <br>
 
-v
+![5](https://github.com/BAEKER-230522/Gateway/assets/115536240/1410d70a-2db0-40e6-ac79-b6fe54d1dc8d)
 
 결국 민감정보들을 모두 application.yaml 에 모아 
 
@@ -75,7 +78,8 @@ v
 
 <br>
 
-v
+![6](https://github.com/BAEKER-230522/Gateway/assets/115536240/d0de3934-6a34-4c27-8794-cafeca0579f9)
+
 
 이로써 모든 소스코드를 public 으로 공개하면서 
 
@@ -85,7 +89,7 @@ v
 
 <br>
 
-v
+![7](https://github.com/BAEKER-230522/Gateway/assets/115536240/521828a5-5524-4ccd-9069-874126a8240c)
 
 하지만 CI 를 도입하면서
 
@@ -103,7 +107,7 @@ Repository secrets 라는 서비스를 알게 되었습니다.
 
 <br>
 
-v
+![8](https://github.com/BAEKER-230522/Gateway/assets/115536240/f3466bf6-d0cd-4cc8-b92c-05e8675679f3)
 
 이 서비스는 지금 상황처럼 
 
@@ -113,7 +117,7 @@ action 환경에서 정상적으로 appliation 이 실행이 가능하게 해줬
 
 <br>
 
-v
+![9](https://github.com/BAEKER-230522/Gateway/assets/115536240/bb604b99-1ef9-48bd-977c-61c900497d06)
 
 이곳에 환경 변수를 추가하고,
 
@@ -182,7 +186,7 @@ docker 를 사용한 모노레포 아키텍처에 도전하게 되었습니다.
 
 <br>
 
-v
+![15](https://github.com/BAEKER-230522/Gateway/assets/115536240/d707d8a9-3f76-44e8-a480-dc3af13410df)
 
 이건 저희가 사용했던 소프트웨어 아키텍처입니다.
 
@@ -238,7 +242,7 @@ UI 작업까지 하는 것이 너무 버거웠고,
 
 <br>
 
-v 
+![16](https://github.com/BAEKER-230522/Gateway/assets/115536240/abc23233-b5b5-4650-9cea-528bf48d2c50)
 
 백커는 java 기반의 Spring boot 를 사용한 서비스였던 점,
 
@@ -270,6 +274,8 @@ redis 를 도입해 refesh token 을 생성하는 방식으로 문제를 해결�
 
 ## 5️⃣ 본격적인 MSA 시작
 
+![18](https://github.com/BAEKER-230522/Gateway/assets/115536240/e94f87d6-1144-411e-bcd5-662e0d34db8a)
+
 SSR 방식에서 CSR 방식으로 
 
 전환 준비가 마무리되어갈 즘
@@ -286,7 +292,7 @@ kafka 를 도입해 보기로 했습니다.
 
 <br>
 
-v
+![19](https://github.com/BAEKER-230522/Gateway/assets/115536240/3b19ed20-79e9-4f0b-93fd-91d9694ade34)
 
 이때까지 NCP 에서 크래딧을 최대한 아껴 쓰기 위해서 
 
@@ -296,7 +302,7 @@ kafka 도입 이후 메모리 과부하로 인해 서버가 먹통이 되거나 
 
 <br>
 
-v
+![20](https://github.com/BAEKER-230522/Gateway/assets/115536240/55d73da8-735b-49b4-81a5-fbd36d0ec7c3)
 
 한 번에 전부 다운되는 문제를 보완하기 위해서 모노레포를 구현했지만 
 
@@ -335,7 +341,8 @@ Netflix Eureka 를 적용해
 
 <br>
 
-v
+![21](https://github.com/BAEKER-230522/Gateway/assets/115536240/a06acf26-1800-4306-86a1-72a8bab2c81b)
+
 
 이건 본격적으로 MSA 로 전환하기 위해 처음 생각한 아키텍처입니다.
 
@@ -361,7 +368,7 @@ CPU 2대와 8G 를 만족시킬 수 없었고,
 
 <br>
 
-v
+![22](https://github.com/BAEKER-230522/Gateway/assets/115536240/f9b30d4a-ef8b-4175-ab62-b01fe33b3e05)
 
 이건 처음으로 요구사항을 만족했던 아키텍처 입니다.
 
@@ -381,7 +388,7 @@ NCP 에서 node 서버로 사용할 인스턴스 4대를 대여해
 
 <br>
 
-v
+![24](https://github.com/BAEKER-230522/Gateway/assets/115536240/1bcbb948-40ce-4994-8cf2-c67542f0fc45)
 
 실제로 이 소프트웨어 아키텍처로 서비스를 해보니 왜 MSA 의 유지 비용이 비싸다고 하는지 이해했습니다.
 
@@ -397,7 +404,7 @@ AWS 의 EC2 로는 시작도 할 수 없는 스케일이었습니다.
 
 <br>
 
-v
+![25](https://github.com/BAEKER-230522/Gateway/assets/115536240/223c2845-0868-420c-8ed3-9b0729f58704)
 
 GCP 는 새로 가입한 회원에게 3개월 동안 300$ 를 이용할 수 있는 크래딧을 제공해 줬습니다.
 
@@ -443,7 +450,7 @@ GCP 에서는 실패한다는 것을 확인했습니다.
 
 <br>
 
-v
+![26](https://github.com/BAEKER-230522/Gateway/assets/115536240/f83dde4d-6f84-48e7-9db2-f4df884b1957)
 
 결국 Solved 서버만 EC2 에서 별도로 분리했고,
 
@@ -465,7 +472,7 @@ NCP 에서 kubernetes 를 사용했던 경험으로
 
 <br>
 
-v
+![28](https://github.com/BAEKER-230522/Gateway/assets/115536240/29b3a715-d517-4baa-9d70-b9c92d543b0a)
 
 계정을 만들어 GKE 와 SSH 접속용 GCE 를 대여하고, 
 
@@ -497,7 +504,7 @@ git hub action runner 를 하나하나 설치해
 
 <br>
 
-v
+![29](https://github.com/BAEKER-230522/Gateway/assets/115536240/603b0951-1b00-4470-8d1b-2f85c7d6eb5c)
 
 먼저 manifest 패키지는 git repository 를 이용하기로 했습니다.
 
@@ -517,7 +524,7 @@ intellij 로 편하게 작업할 수 있는 장점까지 더해졌습니다.
 
 <br>
 
-v
+![30](https://github.com/BAEKER-230522/Gateway/assets/115536240/8b491e19-90d9-4982-a1df-1d27c04b2ded)
 
 두 번째는 Service 의 IP 변경의 간소화입니다.
 
@@ -539,7 +546,7 @@ Nginx 의 External IP 의 A 레코드만 수정하면
 
 <br>
 
-v
+![31](https://github.com/BAEKER-230522/Gateway/assets/115536240/abd1477a-4285-4b91-bf49-b2657c830b2b)
 
 마지막으로 git hub action 문제는 
 
@@ -569,7 +576,7 @@ runner group 으로 묶어서 하나의 runner 만 GCE 에 설치하면
 
 <br>
 
-ㅍ
+![33](https://github.com/BAEKER-230522/Gateway/assets/115536240/a8c1081b-400a-49cf-8e09-9c4c4def50a3)
 
 첫 번째는 테스트 입니다.
 
@@ -587,7 +594,7 @@ service 계층에 대해 SpringBootTest 어노테이션을 사용해 검증하�
 
 <br>
 
-ㅍ
+![34](https://github.com/BAEKER-230522/Gateway/assets/115536240/854fefeb-2374-4925-b149-b7263da42319)
 
 두 번째는 하나의 객체가 너무 많은 책임을 가진 점입니다.
 
@@ -619,7 +626,7 @@ Service 와 Controller 계층을 도메인별로만 분리했기 때문에
 
 <br>
 
-ㅍ
+![35](https://github.com/BAEKER-230522/Gateway/assets/115536240/64bd492a-72ee-48a9-9397-d50d0f329241)
 
 3가지 문제를 개선함과 동시에 레이어드 아키텍처에서 헥사고날 아키텍처로
 
@@ -637,7 +644,7 @@ repository 의 wiki 에 내용을 정리했습니다.
 
 <br>
 
-ㅍ
+![36](https://github.com/BAEKER-230522/Gateway/assets/115536240/91365a39-e3ac-4302-8740-66dc829ac267)
 
 테스트 코드도 크게 리팩토링했습니다.
 
@@ -655,7 +662,7 @@ SpringBootTest 어노테이션을 사용한
 
 <br>
 
-ㅍ
+![37](https://github.com/BAEKER-230522/Gateway/assets/115536240/7eab33f7-ff90-4596-bfe4-4e84c203d57f)
 
 이건 단위 테스트의 객체 구조입니다.
 
@@ -667,7 +674,7 @@ SpringBootTest 어노테이션을 사용한
 
 <br>
 
-ㅍ
+![38](https://github.com/BAEKER-230522/Gateway/assets/115536240/f7b28e08-6a08-468f-83db-8943e1823179)
 
 예시로 My Study 객체를 생성하는 use case 인터페이스입니다.
 
@@ -679,7 +686,7 @@ SpringBootTest 어노테이션을 사용한
 
 <br>
 
-ㅍ
+![39](https://github.com/BAEKER-230522/Gateway/assets/115536240/c5a4bc99-b068-4543-940f-e52aa52d8431)
 
 예시로 테스트 객체 중 초대 메서드를 검증하는 소스코드를 보겠습니다.
 
@@ -693,7 +700,7 @@ SpringBootTest 어노테이션을 사용한
 
 <br>
 
-ㅍ
+![40](https://github.com/BAEKER-230522/Gateway/assets/115536240/571e9bed-83d4-4702-b61c-d61765d7e07c)
 
 목킹 객체는 또 2개로 나눠
 
@@ -705,7 +712,7 @@ SpringBootTest 어노테이션을 사용한
 
 <br>
 
-ㅍ
+![41](https://github.com/BAEKER-230522/Gateway/assets/115536240/297a3dac-56d3-48c0-add1-ec3119853923)
 
 이렇게 순수 검증 로직만 test 객체에 남길 수 있게 되었고 
 
@@ -721,7 +728,7 @@ SpringBootTest 어노테이션을 사용한
 
 <br>
 
-v
+![43](https://github.com/BAEKER-230522/Gateway/assets/115536240/b0bb5ce5-4e7a-48a4-a530-16472362136b)
 
 코드 리팩토링을 진행하던 도중 새로운 pod 가 배포되지 않고 pending 상태로 멈춰버리는 문제가 발생했습니다.
 
@@ -741,7 +748,7 @@ v
 
 <br>
 
-ㅍ
+![44](https://github.com/BAEKER-230522/Gateway/assets/115536240/ef323a9b-cc5b-4bf8-9e6e-4859a4fe8fd9)
 
 먼저 첫 번째 아키텍처 입니다.
 
@@ -767,7 +774,7 @@ Eureka 는 client 서버의 ip 정보를 저장할 뿐
 
 <br>
 
-ㅍ
+![45](https://github.com/BAEKER-230522/Gateway/assets/115536240/fb0e1004-2c7a-4082-85ab-d1ca4488a47f)
 
 첫 번째 문제점을 보완한 두 번째 아키텍처 입니다.
 
@@ -797,7 +804,7 @@ Gateway 에서 nginx 쪽으로 요청을 라우팅 시키지 못했고,
 
 <br>
 
-ㅍ
+![46](https://github.com/BAEKER-230522/Gateway/assets/115536240/8bd48583-c63f-43f1-ab77-4915f27768f8)
 
 또 Git Organization 의 무료 버전에서는 
 
@@ -811,7 +818,7 @@ runner 의 파이프라인도 하나밖에 설정하지 못하는 문제가 있�
 
 <br>
 
-ㅍ
+![47](https://github.com/BAEKER-230522/Gateway/assets/115536240/c0194f90-171c-43af-8c4d-5b0697590b23)
 
 마지막으로 구상한 소프트웨어 아키텍처 입니다.
 
@@ -859,7 +866,8 @@ NCP 크래딧이 조금 남아있어서
 
 <br>
 
-ㅍ
+![48](https://github.com/BAEKER-230522/Gateway/assets/115536240/61cf0020-c102-4cbe-a5ae-0e85576e6724)
+
 
 이 방법으로 서버는 다시 정상적으로 서비스될 수 있었고,
 
