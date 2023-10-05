@@ -36,7 +36,7 @@ AWS 의 EC2 를 사용해 배포한 서비스였습니다.
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 2️⃣ 민감정보 관리와 CI/CD
 
@@ -128,7 +128,7 @@ docker 와 관련된 환경변수들을 추가해
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 3️⃣ Solved 서버의 분리
 
@@ -171,7 +171,7 @@ docker 를 사용한 모노레포 아키텍처에 도전하게 되었습니다.
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 4️⃣ SSR 방식의 모노레포
 
@@ -265,7 +265,7 @@ redis 를 도입해 refesh token 을 생성하는 방식으로 문제를 해결�
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 5️⃣ 본격적인 MSA 시작
 
@@ -358,7 +358,7 @@ NCP 에서 node 서버로 사용할 인스턴스 4대를 대여해 클러스터�
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 6️⃣ GCP 의 GKE 로 정착 그리고 Solved 서버의 분리
 
@@ -432,7 +432,7 @@ NCP 에서 kubernetes 를 사용했던 경험으로 어렵지 않게 GKE 로 이
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 7️⃣ GKE 계정 이동시 세팅의 간소화
 
@@ -522,7 +522,7 @@ runner group 으로 묶어서 하나의 runner 만 GCE 에 설치하면
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 8️⃣ 핵사고날 아키텍처로 리팩토링 시작
 
@@ -694,7 +694,7 @@ SpringBootTest 어노테이션을 사용한 통합 환경 테스트로 변경했
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 9️⃣ GCP 할당량 초과 문제
 
@@ -829,7 +829,7 @@ NCP 크래딧이 조금 남아있어서 크래딧을 전부 소진시키기 위�
 
 <br>
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 ## 🔟 마치며
 
@@ -867,6 +867,6 @@ BAEKER 프로젝트를 진행하면서 많은 문제를 마주하고 절망하�
 
 끝까지 읽어주셔서 감사합니다.
 
-<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting">맨 위로⬆️</a></p>
+<p align="right"><a href="https://github.com/BAEKER-230522/Gateway/wiki/Troubleshooting#1%EF%B8%8F%E2%83%A3-%EC%84%9C%EB%A1%A0">맨 위로⬆️</a></p>
 
 <br>
