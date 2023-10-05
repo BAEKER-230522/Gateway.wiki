@@ -600,6 +600,11 @@ repository 의 wiki 에 내용을 정리했습니다.
 
 <br>
 
+[🔗 패키지 구조](https://github.com/BAEKER-230522/Gateway/wiki/Ground-Rule#️-패키지-구조) <br>
+[🔗 계층간 역할과 책임](https://github.com/BAEKER-230522/Gateway/wiki/Ground-Rule#️-계층간-책임-규칙)
+
+<br>
+
 <img width="858" alt="1" src="https://github.com/BAEKER-230522/Gateway/assets/115536240/9183fb1e-8c69-4223-bf6c-d282d9a96df7">
 
 기존 서비스에 방해되지 않도록 리팩토링 도중 실행할 브랜치 전략도 계획했습니다.
