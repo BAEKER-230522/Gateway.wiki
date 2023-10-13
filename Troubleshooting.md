@@ -96,7 +96,7 @@ action 환경에서는 복호화 키를 알 수 없기 때문에 서버 실행�
 
 <br>
 
-문제를 해결하기 위해 git hub action 에 대해 공부했고
+문제를 해결하기 위해 GitHub action 에 대해 공부했고
 
 Repository secrets 라는 서비스를 알게 되었습니다.
 
@@ -460,7 +460,7 @@ GCE 에 manifest 파일들을 하나하나 복사해 apply 해줬습니다.
 
 Cluster ip 를 하나하나 수정하고 
 
-git hub action runner 를 하나하나 설치해 
+GitHub Action runner 를 하나하나 설치해 
 
 서비스를 배포해 줬습니다.
 
@@ -508,7 +508,7 @@ Service 이름을 사용하는 방식으로 변경했습니다.
 
 ![31](https://github.com/BAEKER-230522/Gateway/assets/115536240/abd1477a-4285-4b91-bf49-b2657c830b2b)
 
-마지막으로 git hub action 문제는 
+마지막으로 GitHub Action 문제는 
 
 runner group 으로 묶어서 하나의 runner 만 GCE 에 설치하면 
 
@@ -777,7 +777,7 @@ Gateway 에서 nginx 쪽으로 요청을 라우팅 시키지 못했고,
 
 게다가 Git Organization 의 무료 버전에서는 
 
-git hub action 의 runner 그룹을 하나밖에 생성하지 못했고,
+GitHub Action 의 runner 그룹을 하나밖에 생성하지 못했고,
 
 runner 의 파이프라인도 하나밖에 설정하지 못하는 문제가 있어서 
 
